@@ -1,0 +1,45 @@
+/* Oxblood x Warm Sand. Every pair below is checked by `npm run contrast`. */
+:root {
+  --bg: #EFE3CA;
+  --paper: #F8F1E1;
+  --ink: #2A0C0E;
+  --muted: #6A4B42;
+  --line: #D6C3A0;
+  --fold: #E0CDA6;
+  --accent: #5E1218;
+  --accent-hover: #7A1A21;
+  --on-accent: #F8F1E1;
+  --lid: #5E1218;
+  --on-lid: #F2E6CC;
+  --under: #E6D2A8;
+  --on-under: #2A0C0E;
+  --good: #3E5B2A;
+  --bad: #8C1B22;
+  --easy: #A9B77E;
+  --medium: #DDA94B;
+  --hard: #5E1218;
+  --on-easy: #2A0C0E;
+  --on-medium: #2A0C0E;
+  --on-hard: #F2E6CC;
+  --grain: .32;
+  --serif: Fraunces, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --wrap: 68rem;
+  --gut: clamp(1rem, 4vw, 2rem);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C0A0B; --paper: #2A1113; --ink: #EBDDC3; --muted: #B79F8A; --line: #4A2A2C; --fold: #3B1D1F;
+    --accent: #E2C48F; --accent-hover: #F0D6A6; --on-accent: #1C0A0B;
+    --lid: #7A1D24; --on-lid: #F2E6CC; --under: #E2C48F; --on-under: #2A0C0E;
+    --good: #A9C27A; --bad: #F29A8F; --grain: .1; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1C0A0B; --paper: #2A1113; --ink: #EBDDC3; --muted: #B79F8A; --line: #4A2A2C; --fold: #3B1D1F;
+  --accent: #E2C48F; --accent-hover: #F0D6A6; --on-accent: #1C0A0B;
+  --lid: #7A1D24; --on-lid: #F2E6CC; --under: #E2C48F; --on-under: #2A0C0E;
+  --good: #A9C27A; --bad: #F29A8F; --grain: .1; color-scheme: dark;
+}
